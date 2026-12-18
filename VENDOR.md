@@ -4,20 +4,20 @@ The files under `_dsa-tokens/` and `_dsa-surface/` are copied unmodified from [d
 
 **Do not edit them.** A local difference belongs in `styles/voltaire.css`, which the page loads after them. Keeping the vendored bytes unchanged is what lets each file be checked against the design system.
 
-- **Donor:** `apexSolarKiss/design-system-ASK` at commit `89397df24550bd5c7f1d64d1c8a8b46143c0219f`, where design-system-ASK#237 merged. All 20 files are at that commit.
+- **Donor:** `apexSolarKiss/design-system-ASK` at commit `633c187df3715e1d226a400175817da6728a50c7`, where design-system-ASK#279 merged. All 20 files are at that commit.
 - **Files:** 20, each byte-identical to its donor's file
 
 | Here | In design-system-ASK | Bytes | SHA-256 |
 |---|---|---:|---|
 | `_dsa-surface/criterion-assessment.css` | `criterion-assessment.css` | 13,883 | `ee0a1201cc90b402c1a33aa101393272a9253b9874ed2656e4cefa0cb79fea6e` |
 | `_dsa-surface/evidence-state.css` | `evidence-state.css` | 13,892 | `512256b76184c0cce974f514d50e6e392ea2721fb7843819c6422c5c71f2e2cb` |
-| `_dsa-surface/review-semantics.css` | `review-semantics.css` | 45,324 | `1d190b8e824037009660273edee35ee332fbc97af76811f2e119cf0dcfde2a24` |
+| `_dsa-surface/review-semantics.css` | `review-semantics.css` | 49,673 | `ee2cc1fb0de5be8d396a698010634be311efd168e9f1c25a485264a9b4750ede` |
 | `_dsa-surface/spectral-state.css` | `spectral-state.css` | 12,463 | `e9801af2e9ed44e9890f907dac76f6cf41b50a81860241aae99f67a35c250fe4` |
-| `_dsa-surface/surface-action.css` | `surface-action.css` | 21,898 | `f00ccde1b4db17687fd6ecd62644700932107352b37476184718f2036209fb2e` |
+| `_dsa-surface/surface-action.css` | `surface-action.css` | 25,142 | `8e9de6a215f73b233d3e9f47954564aa659c333a4062d2631af35eb2a454e4c4` |
 | `_dsa-surface/surface-document-overflow.js` | `surface-document-overflow.js` | 3,623 | `d66d31b36f697e20739ba009dcfa7ba05328be33fd6f401fa41443d3e268bca1` |
 | `_dsa-surface/surface-document.css` | `surface-document.css` | 88,017 | `57140e0d5383f95d4d88001e535c682d0c47152e2165e92516ece2ba4cf999ed` |
 | `_dsa-surface/surface-panel.css` | `surface-panel.css` | 11,230 | `883e24ac5407a4fe24f9149b0d8964a06995cc88b6b6150b1a1bdfd9aee2976e` |
-| `_dsa-surface/surface-shell.css` | `patterns/surface-shell/surface-shell.css` | 72,505 | `2c9bbe388396f88198a08140758832ec09452a68addacce49f275728343559d3` |
+| `_dsa-surface/surface-shell.css` | `patterns/surface-shell/surface-shell.css` | 72,600 | `8b2f2d51655b4ef103eef1947eaa2386e5f07562a05c2909fb9f3281f5a06f75` |
 | `_dsa-surface/surface-shell.js` | `patterns/surface-shell/surface-shell.js` | 53,439 | `a69b9de1d5b316ab8ee37f2670f61284dac5f84be2ba43c522bdc2e2d6f8d5e9` |
 | `_dsa-surface/surface-shell.template.html` | `patterns/surface-shell/surface-shell.template.html` | 15,976 | `9fab10a625cec1e0764f16ec40affe4b26a8333aefcb45f470b1623c338ee9f0` |
 | `_dsa-surface/surface-text-link.css` | `surface-text-link.css` | 7,921 | `9a6acf457ffbe2a0bb31ae28507855b6446195ff9dcd3cc7112f04ec5bf0fce3` |
